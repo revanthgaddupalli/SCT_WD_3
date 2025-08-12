@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="mode-screen" id="mode-screen">
+    <h1>Tic-Tac-Toe</h1>
+    <h2>Select Game Mode</h2>
+    <button class="single-player" onclick="startGame('computer')">Single Player</button>
+    <button class="two-player" onclick="startGame('player')">Two Players</button>
+  </div>
+
+  <div class="game-screen" id="game-screen" style="display: none;">
+    <div class="score-container">
+      <div class="score x-score">X: <span id="score-x">0</span></div>
+      <div class="score o-score">O: <span id="score-o">0</span></div>
+    </div>
+
+    <div class="board" id="board">
+      <div class="line vertical-line-1"></div>
+      <div class="line vertical-line-2"></div>
+      <div class="line horizontal-line-1"></div>
+      <div class="line horizontal-line-2"></div>
+
+      <div class="cells" id="cells">
+      </div>
+    </div>
+
+    <div class="status-text" id="status"></div>
+    <button id="play-again-btn" class="play-again-btn" style="display: none;">Play Again</button>
+    <button onclick="resetToMenu()" class="reset-btn">Back to Menu</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
